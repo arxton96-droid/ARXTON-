@@ -1,0 +1,6 @@
+{
+  "name": "Arxton",
+  "description": "Arxton premium clothing storefront featuring curated Men's, Women's, and numbered Limited Edition collections, cart, and product management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

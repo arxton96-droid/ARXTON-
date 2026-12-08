@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Arxton</string>
+    <string name="brand_wordmark">ARXTON</string>
+    <string name="announcement_banner">Complimentary shipping over ₹5,000 · Free repairs for life</string>
+    <string name="hero_tagline">Clothing cut in small batches, built to outlast the season.</string>
+    <string name="hero_cta">Shop the collection</string>
+    <string name="collection_title">The collection</string>
+    <string name="limited_title">Limited Edition</string>
+    <string name="limited_subtitle">Each Limited Edition piece is made once, in a run of 150 or fewer, and numbered. When a run sells out, it is not made again.</string>
+    <string name="story_title">Fewer pieces, made properly</string>
+    <string name="story_p1">Arxton makes a short range each season. Every piece is cut from long-staple cotton, merino or Italian wool, and sewn in workshops we visit ourselves.</string>
+    <string name="story_p2">If a seam fails or a button comes loose, we repair it free. We would rather you own five things for years than twenty for one winter.</string>
+    <string name="help_title">Help</string>
+    <string name="join_title">Hear about new drops first</string>
+    <string name="join_subtitle">One email when a collection launches. Nothing else.</string>
+    <string name="footer_copy">© 2026 Arxton. Shipping across India · Free returns within 14 days</string>
+</resources>
